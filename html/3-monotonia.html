@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mwyxg9ai-ssx6cjk3z">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>3. Monotonía | Funciones, límites y continuidad</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mwyxg9ai-ssx6cjk3z" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Repaso del concepto de función y operaciones</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="daddy">1. Introducción</a>
+<ul class="other-section">
+<li> <a href="../html/11-concepto-de-funcion-dominio.html" class="no-ch">1.1. Concepto de función. Dominio</a>
+</li>
+<li> <a href="../html/12-composicion-de-funciones-simetria.html" class="no-ch">1.2. Composición de funciones. Simetría</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-puntos-de-corte-con-los-ejes.html" class="no-ch">2. Puntos de corte con los ejes</a>
+</li>
+<li class="active"> <a href="../html/3-monotonia.html" class="active no-ch">3. Monotonía</a>
+</li>
+<li> <a href="../html/4-curvatura.html" class="no-ch">4. Curvatura</a>
+</li>
+<li> <a href="../html/5-tipos-de-funciones.html" class="daddy">5. Tipos de funciones</a>
+<ul class="other-section">
+<li> <a href="../html/51-funcion-polinomica.html" class="no-ch">5.1. Función polinómica</a>
+</li>
+<li> <a href="../html/52-funcion-racional.html" class="no-ch">5.2. Función racional</a>
+</li>
+<li> <a href="../html/53-funciones-logaritmica-y-exponencial.html" class="no-ch">5.3. Funciones logarítmica y exponencial</a>
+</li>
+<li> <a href="../html/54-funciones-definidas-a-trozos.html" class="no-ch">5.4. Funciones definidas a trozos</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/6-ejercicios.html" class="no-ch">6. Ejercicios</a>
+</li>
+</ul>
+</nav><main id="page-mwyxg9ai-ssx6cjk3z" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Funciones, límites y continuidad</p>
+<p class="package-subtitle">Repaso del concepto de función y operaciones</p></div>
+<div class="page-header"><h1 class="page-title">3. Monotonía</h1></div>
+</header><div id="page-content-page-mwyxg9ai-ssx6cjk3z" class="page-content">
+<article id="20260222195624MUAFWJ" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Definiciones. Monotonía</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260217210049CLQJSP" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260217210049CLQJSP&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 99.9703%; background-color: #d4fada;">
+<tbody>
+<tr>
+<td style="width: 99.9703%;">
+<p>Atendiendo a la monotonía podemos clasificar las funciones en tres tipos.</p>
+<p><span style="font-size: medium;"><span style="font-weight: bolder;">·</span></span> Una función real \(f(x)\) es <span style="font-weight: bolder;"><span style="color: #007932;">creciente</span> </span>en un intervalo si para dos valores cualesquiera del intervalo la imagen del menor es menor o igual que la imagen del mayor:</p>
+<p style="text-align: center;">\( f \) es creciente en \((a,b)\) si \(\large\forall\) \( x, x' \in (a,b) / x&lt;x'\Rightarrow f(x) \leq f(x') \)</p>
+<p style="text-align: center;"><img src="../content/resources/20260217210049CLQJSP/creciente-1.png" width="280" height="237" alt="" /></p>
+<p><span style="font-size: medium;"><span style="font-weight: bolder;">·</span></span> Una función real \(f(x)\) es <span style="font-weight: bolder;"><span style="color: #007932;">decreciente</span> </span>en un intervalo si para dos valores cualesquiera del intervalo la imagen del menor es mayor o igual que la imagen del mayor:</p>
+<p style="text-align: center;">\( f \) es decreciente en \((a,b)\) si \(\large\forall\) \( x, x' \in (a,b) / x&lt;x'\Rightarrow f(x) \geq f(x') \)</p>
+<p style="text-align: center;"><img src="../content/resources/20260217210049CLQJSP/decreciente-1.png" width="300" height="221" alt="" /></p>
+<p><span style="font-size: medium;"><span style="font-weight: bolder;">·</span></span> Una función real \(f(x)\) es <span style="font-weight: bolder;"><span style="color: #007932;">constante</span> </span>en un intervalo si todos los valores tienen la misma imagen:</p>
+<p style="text-align: center;">\( f \) es constante en \((a,b)\) si \(\large\exists\) \(k\in \mathds{R}\) / \(\large\forall\) \( x \in (a,b) \Rightarrow f(x)=k \)</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p>Aunque existen funciones que son crecientes, decrecientes o constantes en todo su dominio de definición, lo más habitual es encontrarse con aquellas que tienen una combinación de todos los tipos indicados.<span style="text-align: center; color: #212529; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'; font-size: 16px;">                               </span></p>
+</div>
+</div>
+</div>
+</article><article id="block-mwyxg9am-6gfft64y7" class="box caja-naranja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_sport.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Adelanto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9am-qv0h6vyto" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9am-qv0h6vyto&quot;}">
+<div class="exe-text-template">
+    <table height="133" cellpadding="10" style="width: 98.4051%; height: 133px; background-color: #fff9f2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p style="font-size: 16.8px;">Si la función f(x) verifica en un punto \(x=a\) que <b>su derivada es <span style="color: #e67e23;">positiva</span></b>, \( f'(a) \geq 0 \) <span style="color: #0000ff;">,</span> <b>la función es <span style="color: #e67e23;">creciente</span></b> en dicho punto.</p>
+<p style="font-size: 16.8px;">De forma análoga, si la <b>derivada es <span style="color: #e67e23;">negativa</span></b>, \( f'(a) \leq 0 \) , <b>la función es <span style="color: #e67e23;">decreciente</span></b> en \(x=a\).</p>
+<p style="font-size: 16.8px;">Por lo tanto, basta estudiar los intervalos en los que la función derivada es positiva o negativa para saber cuando es creciente o decreciente.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</article><article id="20260222195624VTNJHD" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Definiciones. Extremos.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260217210049TSOHRQ" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260217210049TSOHRQ&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><table border="0" cellpadding="15" style="width: 99.9902%; background-color: #d4fada;">
+<tbody>
+<tr>
+<td style="width: 99.9705%;">
+<p><span style="font-weight: bolder; color: #007932;">Extremos absolutos.</span></p>
+<p><span style="font-size: large;">·&nbsp;</span>Una función f alcanza su&nbsp;<span style="font-weight: bolder;">máximo absoluto</span> en el punto \(x=a\) si es creciente a la izquierda de este punto y decreciente a su derecha (cuando exista), y el valor de la ordenada (coordenada \(y\)) en el máximo es mayor o igual que en cualquier otro punto del dominio de la función:</p>
+<p style="text-align: center;">\(f(a) \geq f(x)\)&nbsp; &nbsp;\(\large\forall\)\( x\in Dom(f)\)</p>
+<p style="text-align: center;"><img src="../content/resources/20260217210049TSOHRQ/maximoabsoluto.png" width="380" height="300" alt=""></p>
+<p><span style="font-size: large;">·&nbsp;</span>Una función f alcanza su&nbsp;<span style="font-weight: bolder;">mínimo absoluto</span> en el punto \(x=b\) si es decreciente a la izquierda de este punto y creciente a su derecha (cuando exista), y el valor de la ordenada (coordenada \(y\)) en el mínimo es menor o igual que en cualquier otro punto del dominio de la función:</p>
+<p style="text-align: center;">\(f(b) \leq f(x)\) &nbsp; \(\large\forall\)\( x\in Dom(f)\)</p>
+<p style="text-align: center;"><img src="../content/resources/20260217210049TSOHRQ/minimoabsoluto.png" width="350" height="279" alt=""></p>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="15" style="width: 99.9902%;">
+<tbody>
+<tr>
+<td style="width: 99.9705%;">
+<p>En ocasiones hay otros puntos que destacan entre los de su entorno más cercano. Son los:</p>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="15" style="width: 99.9902%; background-color: #d4fada;">
+<tbody>
+<tr>
+<td style="width: 99.9705%;">
+<p><span style="font-weight: bolder; color: #007932;">Extremos relativos.</span></p>
+<p><span style="font-size: large;">·&nbsp;</span>Una función f tiene un&nbsp;<span style="font-weight: bolder;">máximo relativo</span> en el punto \(x=a\) si \(f(a)\) es mayor o igual que en todos los puntos próximos al punto \(x=a\), tanto por la derecha como por la izquierda de él.<span style="font-size: large;"></span></p>
+<p><img src="../content/resources/20260217210049TSOHRQ/maximosrelativos-2.png" width="380" height="278" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><span style="font-size: large;">·&nbsp;</span>Una función f tiene un&nbsp;<span style="font-weight: bolder;">mínimo relativo</span> en el punto \(x=b\) si \(f(b)\) es menor o igual que en todos los puntos próximos al punto \(x=b\), tanto por la derecha como por la izquierda de él.</p>
+<p><img src="../content/resources/20260217210049TSOHRQ/minimosrelativos.png" width="400" height="275" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="block-mwyxg9am-7jihq5j0v" class="box caja-naranja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_sport.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Adelanto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9am-vbgnbdsbg" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9am-vbgnbdsbg&quot;}">
+<div class="exe-text-template">
+    <table border="0" height="180" cellpadding="10" style="width: 100%; height: 111px; background-color: #fff9f2; border-style: none;">
+<tbody>
+<tr style="height: 170px;">
+<td style="width: 100.007%; height: 111px;">
+<p><span style="font-size: 16.8px;">Si una función  tiene un extremo relativo en el punto \(x=a\) y, en él, existe la derivada, entonces se cumple que</span><span style="font-size: 16.8px;">  \( f'(a)=0 \)</span><span style="font-size: 16.8px;">.</span></p>
+<p><span style="font-size: 1.05em;">Los puntos que anulan la primera derivada reciben el nombre de</span><span style="font-size: 1.05em;"> </span><span style="color: #e67e23;"><b style="font-size: 1.05em;">puntos críticos</b></span><span style="font-size: 1.05em;"> </span><span style="font-size: 1.05em;">y, entre ellos, pueden estar los extremos relativos de una función.</span><span style="font-size: 16.8px;"></span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../content/resources/maximo-relativo-en-una-curva-azul.png" width="30%" height="51" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>
+</div>
+</div>
+</article><article id="block-mwz9oqoj-mgw02qz7a" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795801231890-3mjpd0p15" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795801231890-3mjpd0p15&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><table border="0" align="right" cellpadding="15" style="width: 200px;">
+<tbody>
+<tr style="border: 1px solid #ffffff;">
+<td style="border: 1px solid #ffffff;"><img src="../content/resources/lijadora-p.jpeg" height="247" width="200" /></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: justify;">En una de las lijadoras que están automatizando en la empresa de Amalia han comprobado que la cantidad de líquido que debe circular por el inyector debe ser \(12\) unidades mas el triple de uno de los valores que resulta de un cálculo que proporcionan ciertas medidas del objeto que se quiere lijar.</p>
+<p style="text-align: justify;">Calcula la función que proporciona la cantidad de líquido en función del valor proporcionado por el cálculo y comprueba si es creciente o decreciente. Represéntala gráficamente en la ventana interactiva que se encuentra abajo.</p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p>Si \(x\) es el valor proporcionado por el cálculo, la función que indica la cantidad de líquido en función de ese valor es: \[f(x)=3x+12\]</p>
+<p>Dados dos valores \(a&lt;b\)  tenemos que \(3a&lt;3b\)  y por tanto \(3a+12&lt;3b+12\), luego \(f(a)&lt;f(b)\), es decir, la función es creciente.</p></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mwz9mhi7-koe07gb0s" class="box caja-azul">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/iconogeogebra.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Representador de funciones</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwz9mhi7-kkfxaw9oo" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwz9mhi7-kkfxaw9oo&quot;}">
+<div class="exe-text-template">
+    <p><iframe width="646" height="472" style="border: 0px; display: block; margin-left: auto; margin-right: auto;" scrolling="no" src="https://www.geogebra.org/material/iframe/id/c782ykCf/width/646/height/472/border/888888/smb/false/stb/false/stbh/false/ai/true/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"></iframe></p>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/2-puntos-de-corte-con-los-ejes.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/4-curvatura.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mwyxg9ai-bx9mow7zv">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>5.4. Funciones definidas a trozos | Funciones, límites y continuidad</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mwyxg9ai-bx9mow7zv" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Repaso del concepto de función y operaciones</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="daddy">1. Introducción</a>
+<ul class="other-section">
+<li> <a href="../html/11-concepto-de-funcion-dominio.html" class="no-ch">1.1. Concepto de función. Dominio</a>
+</li>
+<li> <a href="../html/12-composicion-de-funciones-simetria.html" class="no-ch">1.2. Composición de funciones. Simetría</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-puntos-de-corte-con-los-ejes.html" class="no-ch">2. Puntos de corte con los ejes</a>
+</li>
+<li> <a href="../html/3-monotonia.html" class="no-ch">3. Monotonía</a>
+</li>
+<li> <a href="../html/4-curvatura.html" class="no-ch">4. Curvatura</a>
+</li>
+<li class="current-page-parent"> <a href="../html/5-tipos-de-funciones.html" class="daddy">5. Tipos de funciones</a>
+<ul class="other-section">
+<li> <a href="../html/51-funcion-polinomica.html" class="no-ch">5.1. Función polinómica</a>
+</li>
+<li> <a href="../html/52-funcion-racional.html" class="no-ch">5.2. Función racional</a>
+</li>
+<li> <a href="../html/53-funciones-logaritmica-y-exponencial.html" class="no-ch">5.3. Funciones logarítmica y exponencial</a>
+</li>
+<li class="active"> <a href="../html/54-funciones-definidas-a-trozos.html" class="active no-ch">5.4. Funciones definidas a trozos</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/6-ejercicios.html" class="no-ch">6. Ejercicios</a>
+</li>
+</ul>
+</nav><main id="page-mwyxg9ai-bx9mow7zv" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Funciones, límites y continuidad</p>
+<p class="package-subtitle">Repaso del concepto de función y operaciones</p></div>
+<div class="page-header"><h1 class="page-title sr-av">5.4. Funciones definidas a trozos</h1></div>
+</header><div id="page-content-page-mwyxg9ai-bx9mow7zv" class="page-content">
+<article id="block-mwyxg9ao-jwlk7s9rx" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Funciones definidas a trozos</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9ao-bru6x7rc2" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9ao-bru6x7rc2&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="10" style="width: 100.015%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 99.925%;">Una función \(f(x)\) es una<span style="color: #007632;"> <span style="font-weight: bolder;">función definida a trozos</span> </span>cuando a lo largo de todos los números reales no queda definida mediante una única expresión, sino que dependiendo del tramo en el que nos encontremos adquiere una forma distinta.</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p>Un ejemplo de este tipo de funciones sería: \[f(x) = \left\{ \begin{array}{ll r@{\;}l}<br /> \text{            }  x+1 &amp; \text{si } &amp; &amp; x &lt; 1 \\<br />  -x+2 &amp; \text{si } &amp;  &amp; x \geq 1 <br />\end{array} \right.\]</p>
+<p style="text-align: justify;">En este caso, para valores menores que \(1\) la función toma la expresión \(f(x)=x+1\)  y para valores mayores o iguales que \(1\)  la función toma la expresión \(f(x)=-x+2\)</p>
+<p style="text-align: justify;">¿Cómo se representa este tipo de funciones?, pues tomando el trozo de representación gráfica de cada una de las expresiones que toma en el intervalo correspondiente. Así, para la función anterior, su representación gráfica sería:</p>
+<p><img src="../content/resources/infografia-de-funcion-definida-a-trozos.png" width="50%" height="33" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<div style="text-align: center;"><br /></div>
+<p style="text-align: justify;">En el caso de la función anterior tenemos que \(f(-4)=(-4)+1=-3\)  ya que  \(-4\) es menor que  \(1\) y que \(f(3)=-3+2=-1\)  ya que  \(3\) es mayor que  \(1\) y por tanto se utiliza la segunda definición.</p>
+<hr />
+<p style="text-align: justify;">La anterior función está definida en dos trozos, pero una función definida a trozos puede tener tantos como se necesite.</p>
+<p style="text-align: justify;">De este tipo de funciones podemos decir que:</p>
+<ul>
+<li style="text-align: justify;">
+<p>El dominio de la función es la unión de cada uno de los intervalos en los que está dividida, quitando de cada uno de ellos los valores en los que no esté definida la expresión correspondiente. Para ello te invitamos a que observes el ejercicio resuelto que aparece seguidamente.</p>
+</li>
+<li style="text-align: justify;">
+<p>Los intervalos de crecimiento y decrecimiento, así como los máximos y mínimos dependen de cada una de las expresiones que toma.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</article><article id="block-mwyxg9ao-jwd3m4odi" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9ao-a0fj9rys6" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9ao-a0fj9rys6&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Realiza la representación gráfica de la siguiente función definida a trozos:</p>
+<p style="text-align: center; margin: 12px 0 4px 0;">\[f(x) = \begin{cases} \dfrac{1}{x} &amp; \text{si } x &lt; 0 \\ x^2 + 1 &amp; \text{si } 0 \le x \le 1 \\ \sqrt{x} &amp; \text{si } x &gt; 1 \end{cases}\]</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Estudio por ramas de la función definida a trozos</h4>
+<p>Analizamos cada una de las tres ramas en su intervalo correspondiente, prestando especial atención a los extremos (puntos cerrados o abiertos) y a las asíntotas:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Primera rama: \(\boldsymbol{f(x) = \dfrac{1}{x}}\) para \(\boldsymbol{x &lt; 0}\)</strong></p>
+<p>Es la rama izquierda de una <strong>hipérbola equilátera</strong> situada en el tercer cuadrante:</p>
+<ul style="margin-bottom: 8px;">
+<li>
+<p><strong>Asíntota horizontal:</strong> \(y = 0\) cuando \(x \to -\infty\) (se acerca al eje \(OX\) por debajo).</p>
+</li>
+<li>
+<p><strong>Asíntota vertical:</strong> \(x = 0\) cuando \(x \to 0^-\) (tiende a \(-\infty\)).</p>
+</li>
+</ul>
+<table style="width: 100%; max-width: 380px; margin: 8px auto 2px auto; border-collapse: collapse; text-align: center; font-size: 0.93em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-2\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-1\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}5\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-2\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Segunda rama: \(\boldsymbol{f(x) = x^2 + 1}\) para \(\boldsymbol{0 \le x \le 1}\)</strong></p>
+<p>Es un tramo de <strong>parábola convexa (\(\cup\))</strong> con vértice en \((0, 1)\). Al tener desigualdades no estrictas (\(\le\)), ambos extremos pertenecen a la gráfica (<strong>puntos cerrados</strong>):</p>
+<table style="width: 100%; max-width: 380px; margin: 8px auto 2px auto; border-collapse: collapse; text-align: center; font-size: 0.93em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0\) (cerrado)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1\) (cerrado)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}25\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(2\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Tercera rama: \(\boldsymbol{f(x) = \sqrt{x}}\) para \(\boldsymbol{x &gt; 1}\)</strong></p>
+<p>Es una <strong>función raíz cuadrada</strong> (creciente y cóncava hacia abajo). Como la desigualdad es estricta (\(x &gt; 1\)), parte del punto \((1, 1)\) con un <strong>punto abierto</strong>:</p>
+<table style="width: 100%; max-width: 380px; margin: 8px auto 2px auto; border-collapse: collapse; text-align: center; font-size: 0.93em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1\) (abierto)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(2\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(4\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #d84315;">\(1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(\sqrt{2} \approx 1{,}41\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">Representación gráfica</h4>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 440 280" style="max-width: 440px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px;"> <defs> <marker id="arrowBluePiece" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 180, 140; sx=45, sy=35) --> <g stroke="#eceff1" stroke-width="1"> <line x1="45" y1="18" x2="45" y2="262"></line> <line x1="90" y1="18" x2="90" y2="262"></line> <line x1="135" y1="18" x2="135" y2="262"></line> <line x1="225" y1="18" x2="225" y2="262"></line> <line x1="270" y1="18" x2="270" y2="262"></line> <line x1="315" y1="18" x2="315" y2="262"></line> <line x1="360" y1="18" x2="360" y2="262"></line> <line x1="405" y1="18" x2="405" y2="262"></line> <line x1="22" y1="35" x2="420" y2="35"></line> <line x1="22" y1="70" x2="420" y2="70"></line> <line x1="22" y1="105" x2="420" y2="105"></line> <line x1="22" y1="175" x2="420" y2="175"></line> <line x1="22" y1="210" x2="420" y2="210"></line> <line x1="22" y1="245" x2="420" y2="245"></line> </g> <!-- Ejes coordenados --> <line x1="18" y1="140" x2="422" y2="140" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBluePiece)"></line> <text x="426" y="144" font-size="12" font-weight="bold" fill="#37474f">X</text> <line x1="180" y1="268" x2="180" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBluePiece)"></line> <text x="186" y="20" font-size="12" font-weight="bold" fill="#37474f">Y</text> <!-- Línea guía vertical en x = 1 --> <line x1="225" y1="70" x2="225" y2="140" stroke="#90a4ae" stroke-width="1.1" stroke-dasharray="4,3"></line> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="45" y1="137" x2="45" y2="143" stroke="#455a64"></line><text x="45" y="131">−3</text> <line x1="90" y1="137" x2="90" y2="143" stroke="#455a64"></line><text x="90" y="131">−2</text> <line x1="135" y1="137" x2="135" y2="143" stroke="#455a64"></line><text x="135" y="131">−1</text> <line x1="225" y1="137" x2="225" y2="143" stroke="#455a64"></line><text x="225" y="155" font-weight="bold" fill="#37474f">1</text> <line x1="270" y1="137" x2="270" y2="143" stroke="#455a64"></line><text x="270" y="155">2</text> <line x1="315" y1="137" x2="315" y2="143" stroke="#455a64"></line><text x="315" y="155">3</text> <line x1="360" y1="137" x2="360" y2="143" stroke="#455a64"></line><text x="360" y="155">4</text> <line x1="405" y1="137" x2="405" y2="143" stroke="#455a64"></line><text x="405" y="155">5</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="177" y1="105" x2="183" y2="105" stroke="#455a64"></line><text x="172" y="108">1</text> <line x1="177" y1="70" x2="183" y2="70" stroke="#455a64"></line><text x="172" y="73">2</text> <line x1="177" y1="35" x2="183" y2="35" stroke="#455a64"></line><text x="172" y="38">3</text> <line x1="177" y1="175" x2="183" y2="175" stroke="#455a64"></line><text x="193" y="178" text-anchor="start">−1</text> <line x1="177" y1="210" x2="183" y2="210" stroke="#455a64"></line><text x="193" y="213" text-anchor="start">−2</text> <line x1="177" y1="245" x2="183" y2="245" stroke="#455a64"></line><text x="193" y="248" text-anchor="start">−3</text> </g> <!-- Rama 1: y = 1/x para x < 0 --> <path d="M 22.5,150.0 L 45,151.7 L 90,157.5 L 112.5,163.3 L 135,175.0 L 148.5,190.0 L 157.5,210.0 L 164.25,240.0 L 166.5,258" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round"></path> <text x="58" y="200" font-size="11.5" font-weight="bold" fill="#1565c0">y = 1/x</text> <!-- Rama 2: y = x^2 + 1 para 0 <= x <= 1 --> <path d="M 180,105 Q 202.5,105 225,70" fill="none" stroke="#0277bd" stroke-width="2.8"></path> <text x="198" y="55" font-size="11.5" font-weight="bold" fill="#0277bd">y = x² + 1</text> <!-- Rama 3: y = sqrt(x) para x > 1 --> <path d="M 225,105 L 247.5,97.1 L 270,90.5 L 315,79.4 L 360,70.0 L 405,61.7" fill="none" stroke="#00838f" stroke-width="2.6" stroke-linejoin="round"></path> <text x="342" y="55" font-size="11.5" font-weight="bold" fill="#00838f">y = √x</text> <!-- Puntos cerrados y abiertos --> <circle cx="180" cy="105" r="4.5" fill="#0277bd"></circle> <circle cx="225" cy="70" r="4.5" fill="#0277bd"></circle> <text x="234" y="68" font-size="10.5" font-weight="bold" fill="#0277bd">(1, 2)</text> <circle cx="225" cy="105" r="4.5" fill="#ffffff" stroke="#d84315" stroke-width="2.2"></circle> <text x="234" y="114" font-size="10.5" font-weight="bold" fill="#d84315">(1, 1)</text> <!-- Punto de referencia (4, 2) --> <circle cx="360" cy="70" r="3.4" fill="#00838f"></circle> <text x="366" y="84" font-size="10" fill="#00838f">(4, 2)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Resumen de saltos:</strong> La función presenta una discontinuidad de <strong>salto infinito</strong> en \(x = 0\) y una discontinuidad de <strong>salto finito</strong> en \(x = 1\) (salta del punto cerrado \((1, 2)\) al punto abierto \((1, 1)\)).</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx0cvwls-dqwidgoav" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795867071183-d9tfnr3j6" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795867071183-d9tfnr3j6&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0px; text-align: justify;">El <strong>Teatro Romano de Mérida</strong> es una construcción promovida por el cónsul Marco Vipsanio Agripa en la antigua ciudad de <em>Emerita Augusta</em> (actual Mérida, España) entre los años 16 y 15 a. C. A lo largo de su historia ha sufrido varias remodelaciones, destacando el levantamiento de su fachada escénica en época de Trajano y las reformas posteriores del siglo IV bajo el emperador Constantino.</p>
+<p style="text-align: justify;">Actualmente, además de acoger el Festival Internacional de Teatro Clásico, el monumento es el escenario del <strong>Stone &amp; Music Festival</strong>, que cada verano reúne a grandes artistas nacionales e internacionales. Durante las pruebas de sonido de uno de estos conciertos —como el que puedes ver en el vídeo—, el equipo técnico está midiendo los decibelios que se alcanzan en las gradas en función del nivel de graves sintonizado (\(x\)), obteniendo la siguiente función:</p>
+<div style="max-width: 480px; margin: 14px auto; text-align: center;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 6px; border: 1px solid #bbdefb; background-color: #000000;"><iframe width="100" height="100" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" src="https://www.youtube.com/embed/Rpv3RiAFKcc" title="Concierto en el Teatro Romano de Mérida - Stone &amp; Music Festival" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<p style="font-size: 0.85em; color: #546e7a; margin: 6px 0 0 0;"><em>Concierto en el Teatro Romano de Mérida (Stone &amp; Music Festival).</em></p>
+</div>
+<p style="text-align: center; margin: 14px 0;">\[f(x) = \begin{cases} x^2 + 2x - 3 &amp; \text{si } x \le -1 \\ \dfrac{3x^2 + 2x - 1}{x^2 - 6x} &amp; \text{si } -1 &lt; x &lt; 5 \\ 3x^2 + 1 &amp; \text{si } x \ge 5 \end{cases}\]</p>
+<p style="text-align: justify;">Sin embargo, el técnico está teniendo problemas con alguna medición. <strong>Ayúdale a determinar el dominio de la función</strong> para saber con qué valores puede trabajar y <strong>representa su gráfica</strong> en la ventana interactiva que aparece más abajo.</p>
+<p style="margin-bottom: 0px; font-size: 0.94em; color: #455a64; text-align: justify;"><em>Recuerda:</em> para representar cada tramo en GeoGebra debes usar el comando <code>Si(condición, función)</code>. Por ejemplo, para introducir el primer tramo escribe en la barra de entrada <code>Si(x &lt;= -1, x^2 + 2x - 3)</code> y pulsa <em>Enter</em>, repitiendo el proceso con los otros dos tramos.</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Cálculo del dominio de la función</h4>
+<p>Analizamos cada uno de los tres tramos dentro de su intervalo de definición para localizar posibles valores conflictivos:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Primer tramo: \(\boldsymbol{f(x) = x^2 + 2x - 3}\) para \(\boldsymbol{x \le -1}\)</strong></p>
+<p style="margin-bottom: 0;">Es una función polinómica, por lo que existe para todos los valores reales de su intervalo \((-\infty, -1]\).</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Segundo tramo: \(\boldsymbol{f(x) = \dfrac{3x^2 + 2x - 1}{x^2 - 6x}}\) para \(\boldsymbol{-1 &lt; x &lt; 5}\)</strong></p>
+<p>Al ser una función racional, no está definida cuando se anula el denominador:</p>
+<p style="text-align: center;">\[ x^2 - 6x = 0 \implies x(x - 6) = 0 \implies x = 0 \quad \text{o} \quad x = 6 \]</p>
+<ul style="margin-bottom: 0;">
+<li>\(x = 0\) pertenece al intervalo \((-1, 5)\), por lo que <strong>queda excluido del dominio</strong> (es el valor que causa el fallo en la medición).</li>
+<li>\(x = 6\) no pertenece al intervalo \((-1, 5)\), por lo que no afecta a esta rama.</li>
+</ul>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Tercer tramo: \(\boldsymbol{f(x) = 3x^2 + 1}\) para \(\boldsymbol{x \ge 5}\)</strong></p>
+<p style="margin-bottom: 0;">Es una función polinómica, por lo que está definida en todo su intervalo \([5, +\infty)\).</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 24px 0; text-align: center; color: #0d47a1;"><strong>Dominio de la función:</strong> \(\boldsymbol{\operatorname{Dom}(f) = \mathbb{R} - \{0\} = (-\infty, 0) \cup (0, +\infty)}\)</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Estudio de cada tramo y representación gráfica</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Primer tramo (\(\boldsymbol{x \le -1}\)): \(\boldsymbol{y = x^2 + 2x - 3}\)</strong></p>
+<p>Es la mitad izquierda de una <strong>parábola convexa (\(\cup\))</strong> cuyo vértice cae justo en el extremo \(x_v = -\dfrac{2}{2} = -1 \implies V(-1, -4)\) (<strong>punto cerrado</strong>). Corta al eje \(OX\) en \((-3, 0)\).</p>
+<table style="width: 100%; max-width: 380px; margin: 8px auto 2px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-3\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-2\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-1\) (cerrado)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(12\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-3\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(-4\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Segundo tramo (\(\boldsymbol{-1 &lt; x &lt; 5}\)): \(\boldsymbol{y = \dfrac{3x^2 + 2x - 1}{x^2 - 6x}}\)</strong></p>
+<ul style="margin-bottom: 8px;">
+<li><strong>Asíntota vertical en \(\boldsymbol{x = 0}\):</strong> \(\displaystyle \lim_{x \to 0^-} \frac{3x^2 + 2x - 1}{x(x - 6)} = \frac{-1}{0^+} = -\infty\)  y  \(\displaystyle \lim_{x \to 0^+} \frac{3x^2 + 2x - 1}{x(x - 6)} = \frac{-1}{0^-} = +\infty\).</li>
+<li><strong>Corte con el eje \(\boldsymbol{OX}\):</strong> \(3x^2 + 2x - 1 = 0 \implies x = \dfrac{1}{3} \approx 0{,}33\) (la otra raíz es \(x = -1\), extremo abierto).</li>
+<li><strong>Extremos abiertos:</strong> en \(x \to -1^+\) tiende a \((-1, 0)\), y en \(x \to 5^-\) tiende a \(\left(5, -\dfrac{84}{5}\right) = (5, -16{,}8)\).</li>
+</ul>
+<table style="width: 100%; max-width: 520px; margin: 8px auto 2px auto; border-collapse: collapse; text-align: center; font-size: 0.91em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-1^+\) (ab.)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px; background-color: #ffebee; color: #c62828;">\(0\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1/3\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(2\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(4\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(5^-\) (ab.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #d84315;">\(0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}38\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #c62828;">A.V.</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #0277bd;">\(0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-1{,}88\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-6{,}88\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #d84315;">\(-16{,}8\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Tercer tramo (\(\boldsymbol{x \ge 5}\)): \(\boldsymbol{y = 3x^2 + 1}\)</strong></p>
+<p>Es una rama creciente de parábola que arranca muy arriba, con un gran salto respecto al tramo anterior, en el <strong>punto cerrado</strong> \((5, 76)\):</p>
+<table style="width: 100%; max-width: 340px; margin: 8px auto 2px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(5\) (cerrado)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(6\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(7\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #0d47a1;">\(76\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(109\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(148\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 440 285" style="max-width: 440px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px;"> <defs> <marker id="arrowBlueMerida" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 210, 210; sx=30, sy=2) --> <g stroke="#eceff1" stroke-width="1"> <line x1="30" y1="16" x2="30" y2="270"></line> <line x1="60" y1="16" x2="60" y2="270"></line> <line x1="90" y1="16" x2="90" y2="270"></line> <line x1="120" y1="16" x2="120" y2="270"></line> <line x1="150" y1="16" x2="150" y2="270"></line> <line x1="180" y1="16" x2="180" y2="270"></line> <line x1="240" y1="16" x2="240" y2="270"></line> <line x1="270" y1="16" x2="270" y2="270"></line> <line x1="300" y1="16" x2="300" y2="270"></line> <line x1="330" y1="16" x2="330" y2="270"></line> <line x1="360" y1="16" x2="360" y2="270"></line> <line x1="390" y1="16" x2="390" y2="270"></line> <line x1="20" y1="50" x2="414" y2="50"></line> <line x1="20" y1="90" x2="414" y2="90"></line> <line x1="20" y1="130" x2="414" y2="130"></line> <line x1="20" y1="170" x2="414" y2="170"></line> <line x1="20" y1="250" x2="414" y2="250"></line> </g> <!-- Ejes coordenados --> <line x1="18" y1="210" x2="418" y2="210" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueMerida)"></line> <text x="423" y="214" font-size="12" font-weight="bold" fill="#37474f">X</text> <line x1="210" y1="274" x2="210" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueMerida)"></line> <text x="216" y="20" font-size="12" font-weight="bold" fill="#37474f">Y</text> <!-- Asíntota vertical x = 0 (coincide con el eje Y) --> <line x1="210" y1="22" x2="210" y2="272" stroke="#d84315" stroke-width="2" stroke-dasharray="6,4"></line> <text x="218" y="36" font-size="10.5" font-weight="bold" fill="#d84315">A.V. x = 0</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="60" y1="207" x2="60" y2="213" stroke="#455a64"></line><text x="60" y="225">−5</text> <line x1="120" y1="207" x2="120" y2="213" stroke="#455a64"></line><text x="120" y="225">−3</text> <line x1="180" y1="207" x2="180" y2="213" stroke="#455a64"></line><text x="180" y="225">−1</text> <line x1="270" y1="207" x2="270" y2="213" stroke="#455a64"></line><text x="270" y="201">2</text> <line x1="330" y1="207" x2="330" y2="213" stroke="#455a64"></line><text x="330" y="201">4</text> <line x1="360" y1="207" x2="360" y2="213" stroke="#455a64"></line><text x="360" y="201" font-weight="bold" fill="#37474f">5</text> <line x1="390" y1="207" x2="390" y2="213" stroke="#455a64"></line><text x="390" y="201">6</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="207" y1="170" x2="213" y2="170" stroke="#455a64"></line><text x="203" y="173">20</text> <line x1="207" y1="130" x2="213" y2="130" stroke="#455a64"></line><text x="203" y="133">40</text> <line x1="207" y1="90" x2="213" y2="90" stroke="#455a64"></line><text x="203" y="93">60</text> <line x1="207" y1="50" x2="213" y2="50" stroke="#455a64"></line><text x="203" y="53">80</text> <line x1="207" y1="250" x2="213" y2="250" stroke="#455a64"></line><text x="203" y="253">−20</text> </g> <!-- Rama 1: y = x^2 + 2x - 3 para x <= -1 --> <path d="M 30,168 L 60,186 L 90,200 L 120,210 L 150,216 L 180,218" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round"></path> <text x="28" y="156" font-size="10.5" font-weight="bold" fill="#1565c0">y = x² + 2x − 3</text> <!-- Rama 2a: racional para -1 < x < 0 --> <path d="M 180,210 L 195,210.8 L 204,212.1 L 207,213.8 L 209.2,226 L 209.7,266" fill="none" stroke="#0277bd" stroke-width="2.4" stroke-linejoin="round"></path> <!-- Rama 2b: racional para 0 < x < 5 --> <path d="M 210.3,26 L 210.6,154 L 211.5,204 L 213,207.4 L 220,210 L 240,211.6 L 270,213.8 L 300,217.1 L 330,223.8 L 345,230.4 L 360,243.6" fill="none" stroke="#0277bd" stroke-width="2.4" stroke-linejoin="round"></path> <text x="295" y="236" font-size="10" font-weight="bold" fill="#0277bd" text-anchor="middle">y = (3x²+2x−1)/(x²−6x)</text> <!-- Rama 3: y = 3x^2 + 1 para x >= 5 --> <path d="M 360,58 L 372,33 L 380,15" fill="none" stroke="#0d47a1" stroke-width="2.8" stroke-linejoin="round"></path> <text x="352" y="34" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="end">y = 3x² + 1</text> <!-- Puntos extremos cerrados y abiertos --> <circle cx="180" cy="218" r="4.2" fill="#1565c0"></circle> <text x="164" y="241" font-size="9.5" font-weight="bold" fill="#1565c0" text-anchor="end">(−1, −4)</text> <circle cx="180" cy="210" r="4.2" fill="#ffffff" stroke="#d84315" stroke-width="2"></circle> <text x="176" y="198" font-size="9.5" font-weight="bold" fill="#d84315" text-anchor="end">(−1, 0)</text> <circle cx="360" cy="243.6" r="4.2" fill="#ffffff" stroke="#d84315" stroke-width="2"></circle> <text x="360" y="261" font-size="9.5" font-weight="bold" fill="#d84315" text-anchor="middle">(5, −16,8)</text> <circle cx="360" cy="58" r="4.4" fill="#0d47a1"></circle> <text x="351" y="61" font-size="10" font-weight="bold" fill="#0d47a1" text-anchor="end">(5, 76)</text> </svg></div>
+<p style="font-size: 0.92em; color: #546e7a; margin-top: 6px; margin-bottom: 0;"><em>Consejo para GeoGebra:</em> introduce las tres ramas con <code>Si(x &lt;= -1, x^2 + 2x - 3)</code>, <code>Si(-1 &lt; x &lt; 5, (3x^2 + 2x - 1)/(x^2 - 6x))</code> y <code>Si(x &gt;= 5, 3x^2 + 1)</code>. Como el tercer tramo comienza en \(y = 76\), recuerda alejar el zoom del eje vertical para verlo en pantalla.</p>
+<p style="font-size: 0.92em; color: #546e7a; margin-top: 6px; margin-bottom: 0;"><img src="../content/resources/teatro.jpg" width="800" height="368" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx0ar4st-uc34mxukd" class="box caja-azul">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/iconogeogebra.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Representador de funciones</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx0ar4st-af03e90a4" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx0ar4st-af03e90a4&quot;}">
+<div class="exe-text-template">
+    <p><iframe width="646" height="472" style="border: 0px; display: block; margin-left: auto; margin-right: auto;" scrolling="no" src="https://www.geogebra.org/material/iframe/id/c782ykCf/width/646/height/472/border/888888/smb/false/stb/false/stbh/false/ai/true/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"></iframe></p>
+</div>
+</div>
+</div>
+</article><article id="block-mx0c9vnq-rhoknzwre" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795866043525-6qx9qc43x" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795866043525-6qx9qc43x&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Si tenemos la función:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \begin{cases} \dfrac{x + 1}{x^2 - 9} &amp; \text{si } x &lt; 0 \\ x^2 + 4 &amp; \text{si } x \ge 0 \end{cases}\]</p>
+<p style="margin-bottom: 0;"><strong>Calcula el dominio y realiza su representación gráfica.</strong></p>
+</div>
+<p>Puedes usar la ventana interactiva que se encuentra encima de este enunciado</p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Cálculo del dominio</h4>
+<p>Estudiamos los posibles puntos conflictivos de cada rama dentro de su propio intervalo de definición:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Primera rama: \(\boldsymbol{f(x) = \dfrac{x + 1}{x^2 - 9}}\) para \(\boldsymbol{x &lt; 0}\)</strong></p>
+<p>Al ser una función racional, no existe en los valores que anulan el denominador:</p>
+<p style="text-align: center;">\[ x^2 - 9 = 0 \implies x^2 = 9 \implies x = \pm 3 \]</p>
+<ul style="margin-bottom: 0;">
+<li>
+<p>\(x = -3\) cumple \(x &lt; 0\), por lo que <strong>queda excluido del dominio</strong>.</p>
+</li>
+<li>
+<p>\(x = 3\) no pertenece al intervalo \(x &lt; 0\), por lo que no afecta a esta rama.</p>
+</li>
+</ul>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Segunda rama: \(\boldsymbol{f(x) = x^2 + 4}\) para \(\boldsymbol{x \ge 0}\)</strong></p>
+<p style="margin-bottom: 0;">Al ser una función polinómica, está definida para todos los valores de su intervalo \([0, +\infty)\).</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 24px 0; text-align: center; color: #0d47a1;"><strong>Dominio de la función:</strong> \(\boldsymbol{\operatorname{Dom}(f) = \mathbb{R} - \{-3\} = (-\infty, -3) \cup (-3, +\infty)}\)</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Estudio de cada rama para la representación gráfica</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Rama izquierda (\(\boldsymbol{x &lt; 0}\)): \(\boldsymbol{y = \dfrac{x + 1}{x^2 - 9}}\)</strong></p>
+<ul style="margin-bottom: 8px;">
+<li>
+<p><strong>Asíntota vertical en \(\boldsymbol{x = -3}\):</strong> \(\displaystyle \lim_{x \to -3^-} \frac{x + 1}{x^2 - 9} = \frac{-2}{0^+} = -\infty\)  y  \(\displaystyle \lim_{x \to -3^+} \frac{x + 1}{x^2 - 9} = \frac{-2}{0^-} = +\infty\).</p>
+</li>
+<li>
+<p><strong>Asíntota horizontal en \(\boldsymbol{-\infty}\):</strong> \(\displaystyle \lim_{x \to -\infty} \frac{x + 1}{x^2 - 9} = 0\) (recta \(y = 0\), acercándose por debajo).</p>
+</li>
+<li>
+<p><strong>Corte con el eje \(\boldsymbol{OX}\):</strong> \(x + 1 = 0 \implies x = -1 \implies\) punto \((-1, 0)\).</p>
+</li>
+<li>
+<p><strong>Extremo en \(\boldsymbol{x = 0}\) (punto abierto):</strong> \(\displaystyle \lim_{x \to 0^-} \frac{x + 1}{x^2 - 9} = -\frac{1}{9} \approx -0{,}11 \implies \left(0, -\frac{1}{9}\right)\).</p>
+</li>
+</ul>
+<table style="width: 100%; max-width: 480px; margin: 8px auto 2px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-4\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px; background-color: #ffebee; color: #c62828;">\(-3\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-2\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(-1\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0^-\) (abierto)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}25\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}43\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #c62828;">A.V.</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}2\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #d84315;">\(-0{,}11\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Rama derecha (\(\boldsymbol{x \ge 0}\)): \(\boldsymbol{y = x^2 + 4}\)</strong></p>
+<p>Es la mitad derecha de una <strong>parábola convexa (\(\cup\))</strong> con vértice en \((0, 4)\) (<strong>punto cerrado</strong> al incluir \(x = 0\)):</p>
+<table style="width: 100%; max-width: 340px; margin: 8px auto 2px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0\) (cerrado)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(2\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #0277bd;">\(4\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(8\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 440 280" style="max-width: 440px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px;"> <defs> <marker id="arrowBlueDom2" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 290, 200; sx=42, sy=20) --> <g stroke="#eceff1" stroke-width="1"> <line x1="38" y1="16" x2="38" y2="266"></line> <line x1="80" y1="16" x2="80" y2="266"></line> <line x1="122" y1="16" x2="122" y2="266"></line> <line x1="164" y1="16" x2="164" y2="266"></line> <line x1="206" y1="16" x2="206" y2="266"></line> <line x1="248" y1="16" x2="248" y2="266"></line> <line x1="332" y1="16" x2="332" y2="266"></line> <line x1="374" y1="16" x2="374" y2="266"></line> <line x1="416" y1="16" x2="416" y2="266"></line> <line x1="20" y1="40" x2="424" y2="40"></line> <line x1="20" y1="80" x2="424" y2="80"></line> <line x1="20" y1="120" x2="424" y2="120"></line> <line x1="20" y1="160" x2="424" y2="160"></line> <line x1="20" y1="240" x2="424" y2="240"></line> </g> <!-- Asíntota vertical x = -3 --> <line x1="164" y1="16" x2="164" y2="268" stroke="#d84315" stroke-width="1.8" stroke-dasharray="6,4"></line> <text x="157" y="34" font-size="11" font-weight="bold" fill="#d84315" text-anchor="end">A.V. x = −3</text> <!-- Ejes coordenados --> <line x1="18" y1="200" x2="424" y2="200" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueDom2)"></line> <text x="428" y="204" font-size="12" font-weight="bold" fill="#37474f">X</text> <line x1="290" y1="270" x2="290" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueDom2)"></line> <text x="296" y="20" font-size="12" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="38" y1="197" x2="38" y2="203" stroke="#455a64"></line><text x="38" y="191">−6</text> <line x1="80" y1="197" x2="80" y2="203" stroke="#455a64"></line><text x="80" y="191">−5</text> <line x1="122" y1="197" x2="122" y2="203" stroke="#455a64"></line><text x="122" y="191">−4</text> <line x1="206" y1="197" x2="206" y2="203" stroke="#455a64"></line><text x="206" y="215">−2</text> <line x1="248" y1="197" x2="248" y2="203" stroke="#455a64"></line><text x="248" y="215">−1</text> <line x1="332" y1="197" x2="332" y2="203" stroke="#455a64"></line><text x="332" y="215">1</text> <line x1="374" y1="197" x2="374" y2="203" stroke="#455a64"></line><text x="374" y="215">2</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="287" y1="160" x2="293" y2="160" stroke="#455a64"></line><text x="282" y="163">2</text> <line x1="287" y1="120" x2="293" y2="120" stroke="#455a64"></line><text x="282" y="123" font-weight="bold" fill="#37474f">4</text> <line x1="287" y1="80" x2="293" y2="80" stroke="#455a64"></line><text x="282" y="83">6</text> <line x1="287" y1="40" x2="293" y2="40" stroke="#455a64"></line><text x="282" y="43">8</text> <line x1="287" y1="240" x2="293" y2="240" stroke="#455a64"></line><text x="307" y="243" text-anchor="start">−2</text> </g> <!-- Rama 1a: y = (x+1)/(x^2-9) para x < -3 --> <path d="M 24,203.4 L 80,205.0 L 122,208.6 L 143,215.4 L 155.6,235.5 L 159.5,266" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round"></path> <!-- Rama 1b: y = (x+1)/(x^2-9) para -3 < x < 0 --> <path d="M 165.7,32 L 168.2,135.6 L 172.4,169.0 L 185,189.1 L 206,196.0 L 248,200.0 L 290,202.2" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round"></path> <text x="225" y="152" font-size="11" font-weight="bold" fill="#1565c0" text-anchor="middle">y = (x + 1)/(x² − 9)</text> <!-- Rama 2: y = x^2 + 4 para x >= 0 --> <path d="M 290,120 Q 336.2,120 382.4,23.2" fill="none" stroke="#0277bd" stroke-width="2.8"></path> <text x="355" y="102" font-size="11.5" font-weight="bold" fill="#0277bd">y = x² + 4</text> <!-- Puntos destacados --> <circle cx="248" cy="200" r="3.8" fill="#1565c0"></circle> <text x="242" y="189" font-size="10" font-weight="bold" fill="#1565c0">(−1, 0)</text> <!-- Punto abierto (0, -1/9) --> <circle cx="290" cy="202.2" r="4.4" fill="#ffffff" stroke="#d84315" stroke-width="2.2"></circle> <text x="300" y="216" font-size="10" font-weight="bold" fill="#d84315">(0, −1/9)</text> <!-- Punto cerrado (0, 4) --> <circle cx="290" cy="120" r="4.6" fill="#0277bd"></circle> <text x="300" y="128" font-size="10.5" font-weight="bold" fill="#0277bd">(0, 4)</text> <!-- Punto de referencia (2, 8) --> <circle cx="374" cy="40" r="3.4" fill="#0277bd"></circle> <text x="382" y="44" font-size="10" fill="#0277bd">(2, 8)</text></svg></div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mwyxg9ao-3mk4lcdxg" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Función valor absoluto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9ao-aqzd519lw" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9ao-aqzd519lw&quot;}">
+<div class="exe-text-template">
+    <div style="background-color: #f1f8f3; border-left: 5px solid #2e7d32; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Un caso particular de función definida a trozos lo tenemos en la <span style="color: #007632;"><strong>función valor absoluto</strong></span>. Sabemos que si \(f(x) = |x|\), entonces:</p>
+<p style="text-align: center; margin: 12px 0;">\[ f(x) = \begin{cases} -x &amp; \text{si } x \le 0 \\[4pt] x &amp; \text{si } x &gt; 0 \end{cases} \]</p>
+<p>De igual manera, tenemos que si \(f(x) = |g(x)|\), entonces:</p>
+<p style="text-align: center; margin: 12px 0;">\[ f(x) = \begin{cases} -g(x) &amp; \text{si } g(x) \le 0 \\[4pt] g(x) &amp; \text{si } g(x) &gt; 0 \end{cases} \]</p>
+<p style="margin-bottom: 0;">En la siguiente imagen podemos ver cómo obtener la gráfica de \(f(x)\) conociendo la de \(g(x)\):</p>
+</div>
+<p></p>
+<p><img src="../content/resources/infografia-de-valor-absoluto-y-funciones-por-tramos.png" width="50%" height="33" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<div style="text-align: center;"><br /></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/53-funciones-logaritmica-y-exponencial.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/6-ejercicios.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

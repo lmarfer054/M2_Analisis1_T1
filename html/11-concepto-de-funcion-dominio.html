@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mwyxg9ai-1u8foic2w">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>1.1. Concepto de función. Dominio | Funciones, límites y continuidad</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mwyxg9ai-1u8foic2w" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Repaso del concepto de función y operaciones</a>
+</li>
+<li class="current-page-parent"> <a href="../html/1-introduccion.html" class="daddy">1. Introducción</a>
+<ul class="other-section">
+<li class="active"> <a href="../html/11-concepto-de-funcion-dominio.html" class="active no-ch">1.1. Concepto de función. Dominio</a>
+</li>
+<li> <a href="../html/12-composicion-de-funciones-simetria.html" class="no-ch">1.2. Composición de funciones. Simetría</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-puntos-de-corte-con-los-ejes.html" class="no-ch">2. Puntos de corte con los ejes</a>
+</li>
+<li> <a href="../html/3-monotonia.html" class="no-ch">3. Monotonía</a>
+</li>
+<li> <a href="../html/4-curvatura.html" class="no-ch">4. Curvatura</a>
+</li>
+<li> <a href="../html/5-tipos-de-funciones.html" class="daddy">5. Tipos de funciones</a>
+<ul class="other-section">
+<li> <a href="../html/51-funcion-polinomica.html" class="no-ch">5.1. Función polinómica</a>
+</li>
+<li> <a href="../html/52-funcion-racional.html" class="no-ch">5.2. Función racional</a>
+</li>
+<li> <a href="../html/53-funciones-logaritmica-y-exponencial.html" class="no-ch">5.3. Funciones logarítmica y exponencial</a>
+</li>
+<li> <a href="../html/54-funciones-definidas-a-trozos.html" class="no-ch">5.4. Funciones definidas a trozos</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/6-ejercicios.html" class="no-ch">6. Ejercicios</a>
+</li>
+</ul>
+</nav><main id="page-mwyxg9ai-1u8foic2w" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Funciones, límites y continuidad</p>
+<p class="package-subtitle">Repaso del concepto de función y operaciones</p></div>
+<div class="page-header"><h1 class="page-title">1.1. Concepto de función. Dominio</h1></div>
+</header><div id="page-content-page-mwyxg9ai-1u8foic2w" class="page-content">
+<article id="block-mwyxg9aj-lxwqea55u" class="box no-header">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9aj-hz37o0ehq" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9aj-hz37o0ehq&quot;}">
+<div class="exe-text-template">
+    <p style="text-align: justify;">Como ya hemos comentado anteriormente, existen situaciones en las que un determinado valor depende de otro mediante algún tipo de relación.</p>
+<p style="text-align: justify;">Por ejemplo, si un libro cuesta \(21\)€, si una persona compra \(2\) libros debe pagar \(42\)€, si compra \(3\) deberá pagar \(63\)€ y si compra \(k\) libros, deberá pagar \(21·k\) €. Pero además, esta situación en algunos casos no está tan clara, por ejemplo, imagina la situación en la que tienen una oferta y por la compra de dos libros te regalan un tercero. En este caso se nos fastidió el invento anterior, pero nuevamente existe una relación clara entre el número de libros que adquirimos y el precio que vamos a pagar al final.</p>
+<p style="text-align: justify;">Existen además, otras situaciones en las que la relación se intuye, pero no está clara. Entre ellas podemos citar la relación entre el peso y la altura de una persona, entre la cantidad de alimento propio de un depredador y el número de depredadores... y otros cuya relación ya se conoce como puede ser la velocidad de un vehículo y el espacio que recorre en un tiempo determinado. Pero ¿Cómo se formaliza científicamente esta situación?</p>
+</div>
+</div>
+</div>
+</article><article id="block-mwyxg9aj-2igzlat3f" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Función</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9aj-k7vgxdjze" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9aj-k7vgxdjze&quot;}">
+<div class="exe-text-template">
+    <table style="width: 250px;" border="0" align="right">
+<tbody>
+<tr style="border: 1px solid #ffffff;">
+<td style="border: 1px solid #ffffff;"><img style="float: right;" src="../content/resources/aplicacion.jpg" height="458" width="573" /></td>
+</tr>
+<tr>
+<td style="text-align: center; border: 1px solid #ffffff;"><span style="font-size: x-small;"><em>Aplicación</em></span><br /></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p style="text-align: justify;">Una <strong>función o aplicación</strong> \(f\) es una relación entre dos conjuntos \(\boldsymbol{X}\) e \(\boldsymbol{Y}\) de forma que cada elemento \(\boldsymbol{x}\) del conjunto \(\boldsymbol{X}\) le hace corresponder un único elemento \(\boldsymbol{y}\) del conjunto \(\boldsymbol{Y}\). En ese caso se dice que \(y = f(x)\).</p>
+<p style="text-align: justify;">En la imagen de la derecha podemos observar gráficamente una función. En ese caso tenemos que:\[f(1)=b, \quad f(2)=c, \quad f(3)=d, \quad f(4)=b\]</p>
+<p style="text-align: justify;">Todo elemento de \(X\) debe participar en la relación, aunque no todos de \(Y\). De hecho, el elemento <span style="color: #e03e2d;">a</span> no recibe relación.</p>
+<p><br /></p>
+<table border="0" style="width: 100%; background-color: #d4fada;" cellpadding="15">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Se llama <strong><span style="color: #008000;">función real de variable real</span></strong> a una relación que asocia a un número <span style="color: #0000ff;">\(\boldsymbol{x}\)</span> de un <span style="color: #0000ff;"><strong>conjunto inicial</strong></span>, otro número <span style="color: #0000ff;">\(\boldsymbol{y}\)</span> de un <span style="color: #0000ff;"><strong>conjunto final</strong></span>.</p>
+<p>El <span style="text-decoration: underline;">número \(\boldsymbol{y}\)<strong> es único</strong></span>, es decir, a \(x\) no se le puede asociar más de un número.</p>
+<p>A las funciones se les suele llamar \(f\), y la relación se expresa de la siguiente manera: \(y = f(x)\).</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</article><article id="block-mwyyxqb4-nog3g2wdi" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795783175535-a1glx5mem" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795783175535-a1glx5mem&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><p style="text-align: justify;">Antes hemos narrado dos situaciones que deseamos retomar. La primera se refiere a la venta de un libro por \(21\)€ cada ejemplar.</p>
+<p><img src="../content/resources/libros.jpg" height="150" width="200" class="position-right" style="text-align: start; display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: justify;">La segunda se refiere a que conocida la velocidad de un vehículo, podemos determinar el espacio que recorre en función del tiempo transcurrido.</p>
+<p style="text-align: justify;">Te pedimos que calcules la función que representa cada una de las situaciones anteriores.</p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p style="text-align: justify;">En la primera situación, los valores que puede tomar son valores naturales y el cero, es decir \(0, 1, 2, 3, ...\)</p>
+<p style="text-align: justify;">La función la definiríamos como \( f(x)=21x\) donde \(x\)  representa el número de ejemplares que compra y \( f(x)\) la cantidad, en euros, que debe pagar.</p>
+<p style="text-align: justify;">En el segundo caso, los valores que puede tomar el tiempo son todos los reales positivos. Si la velocidad a la que va el vehículo es \(v\), la función la definiríamos como \(e(t)=v \cdot t\)  donde \(t\) representa el tiempo transcurrido y \(e(t)\) el espacio recorrido.</p></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mwyxg9aj-pvoci01og" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Dominio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9aj-ksy68e8nq" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9aj-ksy68e8nq&quot;}">
+<div class="exe-text-template">
+    <p style="text-align: justify;">Según hemos observado en el ejercicio anterior, cada una de las funciones está definida en un conjunto determinado. La primera está definida para los números naturales y el cero y la segunda para todos los valores reales positivos. ¿Para qué valores está definida una función determinada?</p>
+<table border="0" cellpadding="10" style="width: 100%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 99.9407%;">Si tenemos una función \(f(x)\), se llama <span style="font-weight: bolder; color: #007632;">dominio de la función</span> al conjunto de valores para los que esa función queda perfectamente definida.</td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: justify;"></p>
+<p style="text-align: justify;">Pero ¿cuáles son los valores para los que una función no existe o no está definida? Muy sencillo, aquellos valores para los que las reglas del cálculo nos indican que no se pueden realizar los propuestos en la función. Mejor lo vemos con un ejemplo.</p>
+</div>
+</div>
+</div>
+</article><article id="block-mwyzjzti-jk3udyrka" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/Icono ejemplo.jpg" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejemplo</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795784214293-y4381glah" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795784214293-y4381glah&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><table border="0" style="width: 100.015%;">
+<tbody>
+<tr>
+<td style="width: 17.0846%; text-align: justify;"><img src="../content/resources/6dc3a17175696e6131.jpg" width="200" height="301" alt="" style="vertical-align: baseline;" /></td>
+<td style="width: 82.9599%; text-align: justify;"><span style="text-align: justify;">En la empresa de Amalia han adquirido una antigua máquina de imprenta que quieren automatizar. Una vez comprobados todos los mecanismos, el programador informático ha diseñado una función que proporciona la presión de los inyectores de tinta en función de la rotación de la rueda que da movimiento a la introducción del papel. Esta función es \[ f(x) = \dfrac{\sqrt{3x + 1}}{x^2 - x - 20} \]Pero en algunas operaciones no funciona correctamente. ¿Puedes ayudar a calcular los valores en los que tiene problemas?</span></td>
+</tr>
+</tbody>
+</table><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="font-family: 'Segoe UI', Arial, sans-serif; color: #1e293b; line-height: 1.65;">
+<p style="margin-top: 0;">Los valores en los que tiene problemas el programador son aquellos en los que no está definida la función, es decir, los que <strong>no están en el dominio</strong>.</p>
+<p>Para averiguarlo vamos a calcular el dominio de la función. En este caso, dado que la función es:</p>
+<div style="text-align: center; font-size: 1.2em; margin: 14px 0; padding: 14px; background-color: #f0f9ff; border: 1px solid #bae6fd; border-radius: 8px; color: #0c4a6e;">\[ f(x) = \dfrac{\sqrt{3x + 1}}{x^2 - x - 20} \]</div>
+<ul style="margin: 12px 0 18px 0; padding-left: 22px;">
+<li style="margin-bottom: 6px;">Observamos que aparece una <strong>raíz cuadrada</strong>, por lo que debemos exigir que lo que hay dentro (el radicando) sea positivo o cero.</li>
+<li>Por otra parte, también aparece una <strong>división</strong>, por lo que debemos exigir que el denominador sea distinto de cero.</li>
+</ul>
+<p>Estas son las dos condiciones que debemos imponer:</p>
+<!-- Condición 1 -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 18px; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">1. Primera condición: radicando mayor o igual que cero</h3>
+<p style="margin: 0 0 10px 0;">Planteamos la desigualdad:</p>
+<div style="text-align: center; margin: 10px 0; padding: 10px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px;">\[ 3x + 1 \ge 0 \;\Rightarrow\; 3x \ge -1 \;\Rightarrow\; x \ge -\dfrac{1}{3} \]</div>
+<p style="margin: 12px 0 8px 0;">Si no eres amigo de las desigualdades, puedes seguir estos pasos: calcula primero los valores que lo anulan:</p>
+<div style="text-align: center; margin: 10px 0; padding: 10px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px;">\[ 3x + 1 = 0 \;\Rightarrow\; 3x = -1 \;\Rightarrow\; x = -\dfrac{1}{3} \]</div>
+<p style="margin: 8px 0 12px 0;">Así, tomamos un valor antes y otro después de este punto:</p>
+<!-- Gráfico SVG 1: Recta real primera condición -->
+<div style="text-align: center; margin: 14px 0;"><svg viewbox="0 0 460 105" style="max-width: 420px; width: 100%; height: auto; background-color: #ffffff; border: 1px dashed #cbd5e1; border-radius: 6px; padding: 6px;"> <!-- Recta principal --> <line x1="35" y1="48" x2="425" y2="48" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"></line> <!-- Marca -2 --> <line x1="105" y1="36" x2="105" y2="60" stroke="#1e293b" stroke-width="3" stroke-linecap="round"></line> <text x="105" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#1e293b">-2</text> <!-- Marca -1/3 --> <line x1="230" y1="26" x2="230" y2="70" stroke="#0284c7" stroke-width="3.5" stroke-linecap="round"></line> <text x="230" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0284c7">-1/3</text> <!-- Marca 1 --> <line x1="355" y1="36" x2="355" y2="60" stroke="#1e293b" stroke-width="3" stroke-linecap="round"></line> <text x="355" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#1e293b">1</text> </svg></div>
+<ul style="margin: 10px 0 10px 0; padding-left: 22px;">
+<li style="margin-bottom: 6px;">Si \( x = -2 \;\Rightarrow\; 3 \cdot (-2) + 1 = -5 \), que es <strong>negativo</strong>, por lo que esta parte no nos sirve.</li>
+<li>Si \( x = 1 \;\Rightarrow\; 3 \cdot 1 + 1 = 4 \), que es <strong>positivo</strong>, por lo que esta parte es la que sirve.</li>
+</ul>
+<p style="margin: 10px 0 0 0;">Por tanto, en esta primera condición el intervalo que nos sirve es \( \left[-\dfrac{1}{3},\, +\infty\right) \).</p>
+</div>
+<!-- Condición 2 -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 18px; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">2. Segunda condición: denominador distinto de cero</h3>
+<p style="margin: 0 0 10px 0;">Debemos exigir que \( x^2 - x - 20 \neq 0 \). Para ello vamos a calcular los valores que anulan el denominador:</p>
+<div style="text-align: center; margin: 10px 0; padding: 12px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px;">\[ x^2 - x - 20 = 0 \;\Rightarrow\; x = \dfrac{1 \pm \sqrt{1 + 80}}{2} = \dfrac{1 \pm 9}{2} \;\Rightarrow\; \begin{cases} x = 5 \\ x = -4 \end{cases} \]</div>
+<p style="margin: 10px 0 0 0;">Así, para esta segunda condición, el intervalo que nos sirve es \( (-\infty, -4) \cup (-4, 5) \cup (5, +\infty) \), es decir, todos los números reales menos el \( -4 \) y el \( 5 \).</p>
+</div>
+<!-- Intersección gráfica -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 18px; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">3. Intersección de las dos condiciones</h3>
+<p style="margin: 0 0 12px 0;">El dominio de la función será la parte en la que se cumplan las dos condiciones simultáneamente. Gráficamente sería la zona en la que coincidan las dos marcas rojas:</p>
+<!-- Gráfico SVG 2: Intersección de intervalos -->
+<div style="text-align: center; margin: 14px 0;"><svg viewbox="0 0 540 165" style="max-width: 500px; width: 100%; height: auto; background-color: #ffffff; border: 1px dashed #cbd5e1; border-radius: 6px; padding: 8px;"> <!-- Guías verticales suaves --> <line x1="285" y1="22" x2="285" y2="142" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4"></line> <line x1="415" y1="22" x2="415" y2="142" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4"></line> <!-- Fila 1: Condición 1 --> <text x="12" y="49" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569">Condición 1</text> <!-- Tramo no válido (negro) --> <line x1="100" y1="45" x2="285" y2="45" stroke="#1e293b" stroke-width="5"></line> <!-- Tramo válido (rojo) --> <line x1="285" y1="45" x2="515" y2="45" stroke="#dc2626" stroke-width="5"></line> <!-- Marca incluida -1/3 --> <line x1="285" y1="30" x2="285" y2="60" stroke="#dc2626" stroke-width="4.5" stroke-linecap="round"></line> <circle cx="285" cy="45" r="5" fill="#dc2626"></circle> <text x="285" y="79" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">-1/3</text> <!-- Fila 2: Condición 2 --> <text x="12" y="119" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569">Condición 2</text> <!-- Toda la recta válida (roja) --> <line x1="100" y1="115" x2="515" y2="115" stroke="#dc2626" stroke-width="5"></line> <!-- Marca excluida -4 --> <line x1="165" y1="100" x2="165" y2="130" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"></line> <circle cx="165" cy="115" r="5" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"></circle> <text x="165" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">-4</text> <!-- Marca excluida 5 --> <line x1="415" y1="100" x2="415" y2="130" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"></line> <circle cx="415" cy="115" r="5" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"></circle> <text x="415" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">5</text> </svg></div>
+</div>
+<!-- Resultado final -->
+<div style="background-color: #f0f9ff; border: 2px solid #0284c7; padding: 15px 18px; border-radius: 8px; color: #0c4a6e; text-align: center;">
+<p style="margin: 0 0 8px 0; font-size: 1.05em;">Por tanto, el dominio de \( f(x) \) es la unión de dos intervalos:</p>
+<div style="font-size: 1.2em; margin: 6px 0;">\[ \text{Dom}(f) = \left[-\dfrac{1}{3},\, 5\right) \cup (5,\, +\infty) \]</div>
+<p style="margin: 6px 0 0 0;">Es decir, todos los valores mayores o iguales que \( -\dfrac{1}{3} \) excepto el \( 5 \).</p>
+</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mwyxg9ak-jf6og99xe" class="box nota-azul">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/think.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Curiosidad </h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9ak-vyd0ua16h" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9ak-vyd0ua16h&quot;}">
+<div class="exe-text-template">
+    <table border="0" align="right" cellpadding="15" style="width: 350px;">
+<tbody>
+<tr style="border: 0px;">
+<td style="border-width: 0px; border-style: solid;"><img src="../content/resources/sell.gif" height="255" width="350" /></td>
+</tr>
+<tr style="border: 0px;">
+<td style="border-width: 0px; border-style: solid; text-align: center;"><em><span style="font-size: xx-small;"><span style="font-size: x-small;"> Sello conmemorativo emitido el año 1957 en la antigua Unión Soviética. El texto dice: 250 años desde el nacimiento del gran matemático y académico Leonhard Euler</span><br /></span></em></td>
+</tr>
+</tbody>
+</table>
+<p align="justify"><strong>Leonhard Euler</strong> (cuyo nombre completo era Leonhard Paul Euler) fue un respetado matemático y físico. Nació el 15 de abril de 1707 en Basilea (Suiza) y murió el 18 de septiembre de 1783 en San Petersburgo (Rusia). Se lo considera el principal matemático del siglo XVIII y como uno de los más grandes de todos los tiempos.<br /><br />Vivió en Rusia y Alemania la mayor parte de su vida y realizó importantes descubrimientos en áreas tan diversas como el cálculo o la teoría de grafos. También introdujo gran parte de la moderna terminología y notación matemática, particularmente para el área del análisis matemático, como por ejemplo la noción de función matemática. Asimismo se le conoce por sus trabajos en los campos de la mecánica, óptica y astronomía.<br /><br />Euler ha sido uno de los matemáticos más prolíficos, y se calcula que sus obras completas reunidas podrían ocupar entre 60 y 80 volúmenes. Una afirmación atribuida a Pierre Simon Laplace expresa la influencia de Euler en los matemáticos posteriores: «Lean a Euler, lean a Euler, él es el maestro de todos nosotros.»<br /><br />En conmemoración suya, Euler ha aparecido en la serie sexta de los billetes de 10 francos suizos, así como en numerosos sellos postales tanto suizos como alemanes y rusos. El asteroide (2002) Euler recibió ese nombre en su honor.</p>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/1-introduccion.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/12-composicion-de-funciones-simetria.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

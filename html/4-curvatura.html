@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mwyxg9ai-09yx75sb3">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>4. Curvatura | Funciones, límites y continuidad</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mwyxg9ai-09yx75sb3" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Repaso del concepto de función y operaciones</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="daddy">1. Introducción</a>
+<ul class="other-section">
+<li> <a href="../html/11-concepto-de-funcion-dominio.html" class="no-ch">1.1. Concepto de función. Dominio</a>
+</li>
+<li> <a href="../html/12-composicion-de-funciones-simetria.html" class="no-ch">1.2. Composición de funciones. Simetría</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-puntos-de-corte-con-los-ejes.html" class="no-ch">2. Puntos de corte con los ejes</a>
+</li>
+<li> <a href="../html/3-monotonia.html" class="no-ch">3. Monotonía</a>
+</li>
+<li class="active"> <a href="../html/4-curvatura.html" class="active no-ch">4. Curvatura</a>
+</li>
+<li> <a href="../html/5-tipos-de-funciones.html" class="daddy">5. Tipos de funciones</a>
+<ul class="other-section">
+<li> <a href="../html/51-funcion-polinomica.html" class="no-ch">5.1. Función polinómica</a>
+</li>
+<li> <a href="../html/52-funcion-racional.html" class="no-ch">5.2. Función racional</a>
+</li>
+<li> <a href="../html/53-funciones-logaritmica-y-exponencial.html" class="no-ch">5.3. Funciones logarítmica y exponencial</a>
+</li>
+<li> <a href="../html/54-funciones-definidas-a-trozos.html" class="no-ch">5.4. Funciones definidas a trozos</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/6-ejercicios.html" class="no-ch">6. Ejercicios</a>
+</li>
+</ul>
+</nav><main id="page-mwyxg9ai-09yx75sb3" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Funciones, límites y continuidad</p>
+<p class="package-subtitle">Repaso del concepto de función y operaciones</p></div>
+<div class="page-header"><h1 class="page-title">4. Curvatura</h1></div>
+</header><div id="page-content-page-mwyxg9ai-09yx75sb3" class="page-content">
+<article id="20260222195624ZIVBLU" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Definición. Curvatura.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260217210049ALEQUV" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260217210049ALEQUV&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="10" style="width: 100.738%; height: 164px; background-color: #d3fada;">
+<tbody>
+<tr style="height: 147.275px;">
+<td style="height: 147.275px; width: 100.029%;" colspan="2">
+<p><span style="font-size: large;"><span style="font-weight: bolder;">·</span></span> Una función, \(f\), es <span style="color: #007632;"><span style="font-weight: bolder;">cóncava </span>(\(\boldsymbol{\cap}\))</span><span style="font-weight: bolder;"> </span>en un intervalo determinado si el segmento que une dos puntos cualesquiera de la curva en dicho intervalo queda por debajo de la gráfica de \(f\) y es <span style="color: #007632;"><span style="font-weight: bolder;">convexa </span>(\(\boldsymbol{\cup}\))</span><span style="font-weight: bolder;"> </span>si queda por encima</p>
+</td>
+</tr>
+<tr>
+<td style="width: 50.0507%;">
+<p><span style="font-size: large;"><span style="font-weight: bolder;"><img src="../content/resources/20260217210049ALEQUV/concava-1.png" width="400" height="302" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></span></span></p>
+<p style="text-align: center;"><span style="font-size: large; color: #007932;"><span style="font-weight: bolder;">Función cóncava (</span></span>\(\color{green}{\boldsymbol{\large{\cap}}}\)<span style="color: #007932;"><strong>)</strong></span></p>
+</td>
+<td style="width: 49.9783%;">
+<p><span style="font-size: large;"><span style="font-weight: bolder;"><img src="../content/resources/20260217210049ALEQUV/convexa-1.png" width="400" height="302" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></span></span></p>
+<p style="text-align: center;"><span style="font-size: large; color: #007932;"><span style="font-weight: bolder;">Función convexa (</span></span>\(\color{green}{\boldsymbol{\large{\cup}}}\)<span style="font-size: large; color: #007932;"><span style="font-weight: bolder;">)</span></span></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" style="width: 100.029%;">
+<ul>
+<li>Los puntos del dominio en los que la función, \(f\), pasa de cóncava a convexa (o viceversa) reciben el nombre de <span style="color: #007932;"><strong>puntos de inflexión</strong>.</span></li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;"> </p>
+</div>
+</div>
+</div>
+</article><article id="block-mwyxg9an-jhjx68ecx" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Definición de curvatura en un punto usando la tangente</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9an-u6s3gkcln" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9an-u6s3gkcln&quot;}">
+<div class="exe-text-template">
+    <p>La curvatura de una función en un punto se puede definir por su relación con la tangente.</p>
+<table border="0" cellpadding="10" style="width: 100.015%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 99.925%;">
+<p>Una función se dice que es <span style="color: #007632;"><span style="font-weight: bolder;">cóncava en un punto</span></span> si al trazar la tangente a la función en dicho punto, la función queda por debajo de la tangente en los alrededores de ese punto.</p>
+<p>Una función se dice que es <span style="color: #007632;"><span style="font-weight: bolder;">convexa en un punto</span></span> si al trazar la tangente a la función en dicho punto, la función queda por encima de la tangente en los alrededores de ese punto.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;"><img src="../content/resources/comparacion-de-curvas-concava-y-convexa.png" width="50%" height="19" alt="" /> </p>
+</div>
+</div>
+</div>
+</article><article id="block-mwz108aj-2f9r8tm93" class="box caja-postit">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260221123105129NQT" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260221123105129NQT&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><span><strong>Cuidado:</strong> En ocasiones puedes encontrar textos en los que los criterios de concavidad y convexidad sean justo los contrarios a los que hemos presentado aquí.</span></p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="block-mwyxg9an-5ltw0r1gg" class="box caja-naranja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_sport.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Adelanto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwyxg9an-mfl0nz38c" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwyxg9an-mfl0nz38c&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="10" style="width: 100%; background-color: #fff9f2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si tenemos una función que admite, al menos, hasta la segunda derivada en un punto \(x=a\) tenemos el siguiente resultado.</p>
+<p>Si<strong> <span style="color: #e67e23;">\(\boldsymbol{f''(a)&gt;0}\)</span></strong>, la función es <span style="color: #e67e23;"><strong>convexa</strong></span> en el punto \(a\).<br />Si<strong> <span style="color: #e67e23;">\(\boldsymbol{f''(a)&lt;0}\)</span></strong>, la función es <span style="color: #e67e23;"><strong>cóncava</strong></span> en \(x=a\).<br />Luego para estudiar los intervalos de concavidad y convexidad de una función, basta estudiar donde es positiva y negativa la segunda derivada.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>Un <span style="color: #e67e23;"><strong>punto de inflexión</strong></span> es aquel en el que la función cambia de curvatura, es decir, en el que pasa de cóncava a convexa o viceversa.</p>
+<p> Si trazamos una tangente a la función en ese punto se puede apreciar que a un lado del punto la función queda por encima de la recta tangente y al otro lado por debajo. </p>
+<p><img src="../content/resources/punto-de-inflexion-destacado.png" width="30%" height="39" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></p>
+<table border="0" cellpadding="10" style="width: 100.015%; background-color: #FFF9F2;">
+<tbody>
+<tr>
+<td style="width: 99.925%;">Como en el punto de inflexión la función pasa de cóncava (\(f''(a)&lt;0\)) a convexa (\(f''(a)&gt;0\)) -o viceversa-, lo normal es que en ese punto la segunda derivada de la función se anule.</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/3-monotonia.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/5-tipos-de-funciones.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
